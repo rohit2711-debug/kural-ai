@@ -26,6 +26,8 @@ st.set_page_config(
     layout="wide"
 )
 
+st.write("Secret keys found:", list(st.secrets.keys()))
+
 st.title("🏥 KURAL - AI Clinic Receptionist")
 st.caption("Your smart Tamil, English and Tanglish clinic assistant")
 
